@@ -869,7 +869,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
     background:
       radial-gradient(ellipse 90% 40% at 30% 18%, rgba(184, 110, 40, 0.3) 0%, transparent 70%),
       linear-gradient(180deg, rgba(26, 12, 6, 0.88) 0%, rgba(28, 16, 9, 0.78) 50%, rgba(22, 40, 28, 0.95) 100%),
-      url("../images/queens-tresen-nah.jpg?v=2") center 35% / cover;
+      url("../images/queens-tresen-nah.jpg?v=3") center 35% / cover;
   }
   /* Reihenfolge auf dem Handy: Plaketten, Logo, dann das Video in der Mitte,
      darunter Slogan und Buttons. display: contents löst den Inhalts-Block
